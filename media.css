@@ -1,0 +1,295 @@
+@media (max-width: 768px) {
+  .navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .logo {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .logo img {
+    width: 120px;
+    height: auto;
+  }
+
+  .nav-links {
+    display: inline-flex; 
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px; 
+    padding: 0;
+    margin: 0;
+  }
+  .hero-content{
+    padding-top: 100px;
+  }
+  .hero-content h1 {
+    font-size: 1.4em; 
+    margin-bottom: 10px;
+  }
+  .hero-content p {
+    font-size: 1em;
+    margin-bottom: 20px;
+    line-height: 3.2; 
+  }
+  .nav-links li {
+    list-style: none;
+  }
+
+  .nav-links a {
+    display: inline-block;
+    font-size: 0.9em;
+    padding: 6px 10px;
+    border-radius: 5px;
+    color: #333;
+    text-decoration: none;
+    }
+  #about {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  #about h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+  }
+
+  .intro-text {
+    font-size: 1em;
+    margin-bottom: 20px;
+    color: #555;
+  }
+
+  .history-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .history-image {
+    display: none;
+  }
+
+  .history-text {
+    max-width: 400px;
+  }
+
+  .history-text p {
+    font-size: 1em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #444;
+  }
+
+  .history-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #e67e22;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+  }
+
+  .history-button:hover {
+    background-color: #cf711f;
+  }
+  #special {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  #special h2 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+  }
+
+  #special p {
+    font-size: 1em;
+    margin-bottom: 20px;
+    color: #555;
+  }
+
+  .offers-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .offer-card {
+    width: 100%;
+    max-width: 300px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+  }
+
+  .offer-card img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 8px;
+  }
+
+  .offer-card h3 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+  }
+
+  .offer-card p {
+    font-size: 0.95em;
+    margin-bottom: 10px;
+  }
+
+  .price {
+    font-size: 1em;
+    color: #e67e22;
+  }
+
+  .price del {
+    color: #999;
+    margin-right: 8px;
+  }
+  #menu {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  #menu h2 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+  }
+
+  #menu p {
+    font-size: 1em;
+    margin-bottom: 20px;
+    color: #555;
+  }
+
+  .menu-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .menu-item {
+    width: 100%;
+    max-width: 320px;
+    /* background-color: #fff; */
+    /* border-radius: 10px; */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+  }
+
+  .menu-item img {
+    /* width: 100%;
+    height: auto;
+    display: block; */
+    border-radius: 50%;
+    width: 120px;        
+    height: 120px;
+    object-fit: cover; 
+  }
+
+  .item-details {
+    padding: 15px;
+    text-align: left;
+  }
+
+  .item-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  .item-desc {
+    font-size: 0.95em;
+    color: #444;
+  }
+
+  .bottom-button {
+    margin-top: 30px;
+  }
+
+  .yellow-button {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #f4c542;
+    color: #000;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+
+  .yellow-button:hover {
+    background-color: #e0b832;
+  }
+  .meal-times-section {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .meal-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .meal-card {
+    width: 100%;
+    max-width: 300px;
+    /* background-color: #fff; */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+  .meal-card img {
+    width: 80px;
+    height: auto;
+    margin-bottom: 10px;
+  }
+
+  .meal-card h3 {
+    font-size: 1.2em;
+    margin-bottom: 5px;
+  }
+
+  .meal-time {
+    font-size: 1em;
+    
+  }
+  
+  .gallery-group {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gallery-group img {
+    width: 90%;
+    height: 160px;
+   }
+  .info-form-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .form-box,
+  .info-box {
+    width: 100%;
+  }
+
+
+}
+
